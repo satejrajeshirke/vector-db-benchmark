@@ -1,0 +1,2 @@
+# Core package uses Python 3.10+ standard library (including sqlite3 FTS5).
+pytest>=8.0.0
